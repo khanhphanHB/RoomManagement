@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="RoomManagement2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/RoomManagement/dist/RoomManagement.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
